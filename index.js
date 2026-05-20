@@ -7,7 +7,11 @@ const PORT = 8888;
 app.get("/", (_, res) => res.send("Just a bot"));
 
 app.get("/random-image", async (req, res) => {
-  const targetUrl = "https://picsum.photos/1170/2532?random";
+  const { width = 1170, height = 2532, grayscale = false } = req.query;
+
+  let targetUrl = `https://picsum.photos/${width}/${height}?random`;
+  if (grayscale)
+    targetUrl = `https://picsum.photos/${width}/${height}?random&grayscale`;
 
   try {
     // 1. Fetch URL. Node.js sẽ tự động "navigate" qua các bước redirect (302)
