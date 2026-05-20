@@ -1,0 +1,13 @@
+{
+  "name": "random-img",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "stream": "^0.0.3"
+  }
+}
