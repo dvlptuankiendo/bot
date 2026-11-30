@@ -4,7 +4,7 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "dev": "node index.js"
+    "dev": "node --watch-path=./index.js index.js"
   },
   "dependencies": {
     "express": "^5.2.1",
